@@ -1,6 +1,4 @@
-Here is a list of all commands in the language, what they do, and their syntax.
-
-***
+### All Commands Currently Implemented
 
 * const
 
@@ -68,12 +66,11 @@ Converts a string into a value and sets it to b.`parse:a:b`
 
 ***
 
-Commands that have yet to be implemented but maybe in the future.
+### SPECIAL COMMANDS: These special commands may not work like most.
 
+* `.to_owned()`
+Can be appended to the end of a string when it's created to turn it into a full String from an str or a &str.`var:a:"STRING".to_owned()`
 
 ***
 
-SPECIAL COMMANDS: These special commands may not work like most.
-
-`.to_owned()`
-Can be appended to the end of a string when it's created to turn it into a full String from an str or a &str.`var:a:"STRING".to_owned()`
+### Commands that have yet to be implemented but maybe in the future
